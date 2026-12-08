@@ -54,6 +54,7 @@
 - **[TiDB](https://pingcap.com/)** - An open-source, distributed SQL database compatible with MySQL.
 - **[Google Spanner](https://cloud.google.com/spanner)** - A fully managed, globally distributed SQL database offering strong consistency.
 - **[Vitess](https://vitess.io/)** - A database clustering system for horizontal scaling of MySQL.
+- **[SingleStore](https://www.singlestore.com/)** - A distributed SQL database that runs transactions, analytics, vector and full-text search in one engine, compatible with the MySQL wire protocol.
 
 ## Distributed Graph Databases
 
