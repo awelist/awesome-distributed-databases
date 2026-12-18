@@ -45,6 +45,7 @@
 - **[Redis](https://redis.io/)** - An in-memory key-value store supporting replication and sharding.
 - **[Etcd](https://etcd.io/)** - A distributed key-value store for configuration management and service discovery.
 - **[Consul](https://www.consul.io/)** - A distributed key-value store used for service discovery and configuration.
+- **[DurableStore](https://github.com/nazeeh111/DurableStore)** - Single-writer Rust byte key-value store with atomic batches and checksummed crash recovery.
 - **[Hazelcast](https://hazelcast.com/)** - A distributed in-memory data grid for real-time applications.
 
 ## Distributed SQL Databases
